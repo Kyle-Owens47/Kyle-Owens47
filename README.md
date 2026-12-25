@@ -1,16 +1,15 @@
-## Hi there 👋
+# Howdy, I'm Kyle-Owens47 🌱
 
-<!--
-**Kyle-Owens47/Kyle-Owens47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer · Playing with embedded hardware
 
-Here are some ideas to get you started:
+**What do you do outside of code?**
+Enjoys cycling. Collecting hobbies faster than time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a web developer. Runs on caffeine and curiosity. Based in Ahmedabad.
+
+**What do you work with?**
+Java, C++ & Python, TypeScript & Node.js, Julia, Python, Go & Rust.
+
+**What are you working on right now?**
+Building a home lab setup; Learning Julia and Haskell.
